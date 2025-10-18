@@ -1,0 +1,33 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+body {
+  font-family: serif;
+  text-decoration: solid;
+  text-transform: capitalize;
+  text-align: center;
+  background-color: #458177;
+}
+h2 {
+  color: rgb(255, 255, 255);
+  background-color: #5f2d2d;
+}
+h1 {
+  color: aliceblue;
+  background-color: #5b5d7e;
+}
+li {
+  font-size: larger;
+  color: rgb(228, 229, 232);
+}
+.Home:hover {
+  text-decoration: underline;
+  color: rgb(255, 102, 0);
+  background-color: #fff;
+  font-family: sans-serif;
+  text-align: center;
+  font-size: larger;
+  cursor: pointer;
+}

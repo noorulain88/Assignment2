@@ -1,0 +1,40 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+body {
+  font-style: normal;
+  font-size: larger;
+  text-transform: capitalize;
+  background-color: #b4a4a4;
+}
+h2 {
+  color: rgb(172, 12, 66);
+  background-color: #000000;
+  text-align: center;
+}
+h1 {
+  color: rgb(172, 12, 66);
+  background-color: #000000;
+  text-align: center;
+}
+
+figure {
+  font-style: italic;
+  color: rgb(10, 10, 7);
+  text-align: center;
+  background-color: #fff;
+}
+p {
+  color: rgb(6, 5, 6);
+}
+.home:hover {
+  text-transform: uppercase;
+  text-decoration: underline;
+  color: rgb(226, 134, 43);
+  cursor: pointer;
+}
+div {
+  text-align: center;
+}

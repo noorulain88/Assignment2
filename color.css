@@ -1,0 +1,32 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+body {
+  text-align: center;
+  background-color: #853e3e;
+}
+h1 {
+  color: rgb(255, 255, 255);
+  background-color: #36217a;
+  font-family: serif;
+  text-decoration: solid;
+}
+a {
+  color: rgb(3, 3, 3);
+  font-size: larger;
+  width: 200px;
+  height: 200%;
+  border-radius: 50px;
+}
+a:hover {
+  color: rgb(20, 47, 255);
+  background-color: #fff;
+  font-style: italic;
+  font-size: medium;
+}
+p {
+  color: #2c1285;
+  font-size: larger;
+}
